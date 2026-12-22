@@ -138,6 +138,7 @@ Weeks start on Monday. Days are the person's own, in their time zone.
 
 **Conditions:** a value, `null` (not set), or one or more of `gte` (at least), `lte` (at most), `in` (one of these) and `contains` (part of a
 text; capitals do not matter, in any language). A date may be `"yesterday"`, `"today"` or `"tomorrow"`.
+`source` without a colon means all of that kind: `"garmin"` finds every `garmin:...`.
 
 ```json block
 {"kind": "figure", "title": "Coffee", "format": "money",
@@ -149,6 +150,9 @@ text; capitals do not matter, in any language). A date may be `"yesterday"`, `"t
 ```
 
 **What two devices saw counts once**, in every block. You do not have to do anything for it.
+
+**Kilograms and pounds** in one figure or chart are worked out in the unit used most. Other units that differ are refused: choose one with
+`where`.
 
 ## Money
 
