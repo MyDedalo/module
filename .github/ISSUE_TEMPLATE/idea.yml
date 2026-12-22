@@ -1,0 +1,11 @@
+name: Suggest an idea
+description: Something you would like it to do
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to do that you cannot do now?
+      description: Everybody can read this. Leave out your own data.
+    validations:
+      required: true

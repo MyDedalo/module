@@ -1,0 +1,14 @@
+{
+  "access": {"sleep": "add"},
+  "blocks": [
+    {"kind": "figure", "title": "A usual night, last 7 days", "format": "duration", "compare": true,
+     "query": {"from": "sleep", "range": "7_days", "avg": "duration_s"}},
+    {"kind": "figure", "title": "Shortest night, last 7 days", "format": "duration",
+     "query": {"from": "sleep", "range": "7_days", "min": "duration_s"}},
+    {"kind": "chart", "title": "Each night, last 4 weeks", "style": "bar", "format": "duration",
+     "query": {"from": "sleep", "range": "4_weeks", "group": "day", "sum": "duration_s"}},
+    {"kind": "table", "title": "Last nights", "columns": ["start", "end", "duration_s"],
+     "query": {"from": "sleep", "sort": "-start", "limit": 7}},
+    {"kind": "form", "title": "Add a night", "creates": "sleep", "fields": ["start", "end"]}
+  ]
+}

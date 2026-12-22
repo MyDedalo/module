@@ -1,0 +1,21 @@
+# Checks your add-on each time it changes, with the same check that MyDedalo makes when it is added to the marketplace.
+# The result is under "Actions". There is no need to change this file.
+name: Check
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: MyDedalo/marketplace@main

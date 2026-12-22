@@ -1,0 +1,12 @@
+{
+  "kind": "module",
+  "name": "my-sleep",
+  "title": "My sleep",
+  "description": "How long you sleep, night by night, and a quick way to add a night.",
+  "version": "1.0.0",
+  "author": "Your name",
+  "tags": ["sleep", "health"],
+  "licence": "MIT",
+  "min_app": "0.1.0",
+  "main": "module.json"
+}
