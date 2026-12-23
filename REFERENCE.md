@@ -41,7 +41,7 @@ The examples below use this data. Today is Monday 21 December 2026, in Rome.
 ```json data
 {
   "workout": [
-    {"start": "2026-12-15T07:00:00+01:00", "sport": "run", "distance_m": 8000, "duration_s": 2700},
+    {"start": "2026-12-14T07:00:00+01:00", "sport": "run", "distance_m": 8000, "duration_s": 2700},
     {"start": "2026-12-18T18:00:00+01:00", "sport": "ride", "distance_m": 20000, "duration_s": 3600},
     {"start": "2026-12-21T07:00:00+01:00", "sport": "run", "distance_m": 5000, "duration_s": 1650}
   ],
