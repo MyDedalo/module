@@ -73,7 +73,8 @@ Every block may have a `title` (at most 80 characters) and `"hidden": true`.
  "query": {"from": "workout", "where": {"sport": "run"}, "range": "this_week", "sum": "distance_m"}}
 ```
 
-`compare` adds the same number for the period before: here, last week.
+`compare` adds the same number for the period before. For `this_week` and `this_month` that is the same days of last week or last
+month: on a Wednesday, last Monday to Wednesday.
 
 ```json result
 {"value": 5000, "previous": 8000}
